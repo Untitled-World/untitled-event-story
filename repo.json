@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "name": "untitled-event-story",
+  "kind": "event_story",
+  "mode": "index-only",
+  "childManaged": true,
+  "splitRule": {
+    "type": "year",
+    "key": "event-slug-year"
+  },
+  "children": [
+    "untitled-event-story-2020",
+    "untitled-event-story-2021",
+    "untitled-event-story-2022",
+    "untitled-event-story-2023",
+    "untitled-event-story-2024",
+    "untitled-event-story-2025",
+    "untitled-event-story-2026"
+  ],
+  "keyType": "bundle-name",
+  "urlTemplate": "https://untitled-world.github.io/untitled-event-story/{path}",
+  "deliveryBaseUrl": "https://untitled-world.github.io/untitled-event-story/",
+  "status": "ready"
+}
